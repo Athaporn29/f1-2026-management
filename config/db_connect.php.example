@@ -1,0 +1,13 @@
+<?php
+// ไฟล์นี้เป็นเพียงตัวอย่างสำหรับตั้งค่าฐานข้อมูล
+$servername = "your_host_name"; // เช่น localhost
+$username = "your_username";     // เช่น root
+$password = "your_password";     
+$dbname = "your_database_name";  // เช่น f1_2026_db
+
+$conn = new mysqli($servername, $username, $password, $dbname);
+
+if ($conn->connect_error) {
+    die("Connection failed: " . $conn->connect_error);
+}
+?>
